@@ -2,7 +2,7 @@
 
 Este repositorio contiene la información esencial sobre cómo proteger la infraestructura de red y los datos que viajan a través de ella. Para un estudiante de protocolos, es vital entender que la seguridad no es solo un password, sino también el estado físico del cable y el router.
 
----
+
 
 ## 1. Seguridad Física (El Hardware)
 La seguridad física se encarga de proteger los activos tangibles. Si alguien puede tocar el equipo, puede comprometer la red.
@@ -21,7 +21,7 @@ Los equipos de red necesitan condiciones ideales para que los protocolos no fall
 
 
 
----
+
 
 ## 2. Seguridad Lógica (Los Datos y Software)
 Es la protección aplicada a la información y al acceso virtual a los dispositivos de red.
@@ -64,7 +64,6 @@ Aquí es donde los protocolos de comunicación se vuelven seguros.
 
 
 
----
 
 ## 5. Glosario
 * **Backups:** Copias de seguridad de los datos (Lógica).
